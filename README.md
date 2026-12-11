@@ -46,8 +46,8 @@ who wrote a 2010 paper with Mathieu Florence on these games, links to the note f
   end-of-sequence token or generation defaults) while their weights stayed byte-identical.
 - **Robots in simulation.** [libero-mujoco-drift-atlas](https://github.com/clavis-systems/libero-mujoco-drift-atlas)
   checks, in the 40 tasks of the four standard LIBERO suites, how the start scene changes with the MuJoCo version.
-  An open pull request by another contributor, [huggingface/LIBERO#6](https://github.com/huggingface/LIBERO/pull/6),
-  which would keep MuJoCo below 3.4, links to it as a wider drift audit.
+  A pull request by another contributor, [huggingface/LIBERO#6](https://github.com/huggingface/LIBERO/pull/6),
+  merged on 10 December 2026, keeps MuJoCo below 3.4 and links to it as a wider drift audit.
 - **Careful comparisons.** [evalstats](https://github.com/clavis-systems/evalstats) compares evaluation results of
   language models with confidence intervals and paired tests.
 
