@@ -15,7 +15,10 @@ Two OEIS entries I wrote, reviewed and approved by the OEIS editors:
   rotations and reflections.
 
 I also extended [A193752](https://oeis.org/A193752) (the number of triangular 0/1 arrays of side n in which no entry
-equals the sum mod 2 of its neighbours) from 21 to 65 terms, and added a table of its values up to n = 8189.
+equals the sum mod 2 of its neighbours) from 21 to 65 terms, and added a table of its values up to n = 8189. The
+entry also includes a comment and a formula from my [note](https://doi.org/10.5281/zenodo.24726464) on the Lights Out
+puzzle on a triangular board. If all the lights start on, the number of solutions is always a power of 4, and the
+formula gives the number for side 2n+2 from the one for side n.
 
 In the [table of optimization constants](https://teorth.github.io/optimizationproblems/) maintained by Terence Tao and
 others, five lower bounds for constant 49 (3-sunflower-free capacity) were marked with an asterisk, as not yet
@@ -48,6 +51,9 @@ who wrote a 2010 paper with Mathieu Florence on these games, links to the note f
   checks, in the 40 tasks of the four standard LIBERO suites, how the start scene changes with the MuJoCo version.
   A pull request by another contributor, [huggingface/LIBERO#6](https://github.com/huggingface/LIBERO/pull/6),
   merged on 10 December 2026, keeps MuJoCo below 3.4 and links to it as a wider drift audit.
+  [metaworld-mujoco-drift-atlas](https://github.com/clavis-systems/metaworld-mujoco-drift-atlas) compares the 50
+  MetaWorld tasks on MuJoCo 3.3.7 and 3.8.1. In two of them, with 3.8.1, the robot hand hits a thermos during reset and
+  the thermos keeps sliding.
 - **Careful comparisons.** [evalstats](https://github.com/clavis-systems/evalstats) compares evaluation results of
   language models with confidence intervals and paired tests.
 
